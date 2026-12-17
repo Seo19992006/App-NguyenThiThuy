@@ -3,16 +3,59 @@
   "version": "1.0.0",
   "main": "index.js",
   "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "9.2.1",
+    "@react-native-community/netinfo": "12.0.1",
+    "@react-native-community/slider": "5.2.1",
+    "@react-navigation/bottom-tabs": "^7.22.0",
+    "@react-navigation/drawer": "^7.14.5",
+    "@react-navigation/native": "^7.5.2",
+    "@react-navigation/native-stack": "^7.21.1",
+    "@reduxjs/toolkit": "^2.16.0",
+    "axios": "^1.22.0",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
     "expo": "~58.1.1",
+    "expo-asset": "~58.0.21",
+    "expo-audio": "~58.0.12",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-notifications": "~58.1.11",
     "expo-status-bar": "~58.0.5",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
     "react": "19.3.0",
-    "react-native": "0.88.1"
+    "react-native": "0.88.1",
+    "react-native-autocomplete-input": "^5.5.6",
+    "react-native-calendars": "^1.1314.0",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-modal-datetime-picker": "^18.0.0",
+    "react-native-paper": "^5.15.5",
+    "react-native-popup-menu": "^0.19.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1",
+    "react-native-worklets": "0.13.0",
+    "react-redux": "^9.3.1",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4"
   },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "server:db": "node server/ServerDB.js",
+    "server:io": "node server/ServerIO.js",
+    "server:blog": "node server/ServerBlog.js",
+    "servers": "node server/startAll.js"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.3"
+  }
 }
